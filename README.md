@@ -74,6 +74,16 @@ banco_digital/
 
 ---
 
+## 📸 Demonstração
+
+<p align="center">
+  <img src="docs/dashboard.png" alt="Dashboard financeiro do Banco Digital com KPIs, fluxo de caixa mensal, entradas vs saídas e gastos suspeitos" width="860">
+</p>
+
+> Dashboard em Streamlit rodando localmente. Os dados exibidos são **fictícios**, gerados só para demonstração (65 transações em 6 meses, incluindo duas saídas atípicas).
+
+---
+
 ## 🚀 Como executar o projeto
 
 ### 1. Clonar repositório
