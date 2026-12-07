@@ -1,5 +1,7 @@
 # 💰 Banco Digital - Sistema de Análise Financeira
 
+![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) [![CI](https://github.com/euwalteraugusto/banco-digital/actions/workflows/ci.yml/badge.svg)](https://github.com/euwalteraugusto/banco-digital/actions/workflows/ci.yml) [![Licença: MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green.svg)](LICENSE)
+
 Sistema simples de simulação de operações bancárias com foco em análise de transações e detecção de gastos suspeitos.  
 O projeto integra banco de dados SQLite, processamento com Python e dashboard interativo com Streamlit.
 
